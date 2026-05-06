@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prom Night Awards 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark-blue: #0A0E14;
+            --white: #F4F4F4;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--dark-blue);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Background Animation */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at center, #1a1f2c 0%, #0a0e14 100%);
+            z-index: -1;
+        }
+
+        header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 1px solid var(--gold);
+            background: linear-gradient(rgba(10, 14, 20, 0.7), rgba(10, 14, 20, 0.7)), 
+                        url('https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=2070') center/cover;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 4rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+            letter-spacing: 5px;
+            text-shadow: 2px 2px 10px rgba(212, 175, 55, 0.3);
+        }
+
+        .intro-text {
+            max-width: 800px;
+            font-size: 1.2rem;
+            font-weight: 300;
+            font-style: italic;
+            color: #ccc;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: -100px auto 100px;
+            padding: 0 20px;
+        }
+
+        .award-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .award-card {
+            background: var(--glass);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 30px;
+            border-radius: 5px;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .award-card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 3px; height: 0;
+            background: var(--gold);
+            transition: 0.4s;
+        }
+
+        .award-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .award-card:hover::before {
+            height: 100%;
+        }
+
+        .award-card h3 {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .award-card p {
+            font-size: 0.95rem;
+            color: #ddd;
+            font-weight: 300;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            header { height: auto; padding: 100px 20px; }
+            .container { margin-top: 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PROM NIGHT AWARDS</h1>
+        <p class="intro-text">
+            “Ladies and gentlemen, as we immerse ourselves in the magic of this evening, it is time to recognize the remarkable individuals who have added a special brilliance to our journey. We are honored to present a series of accolades that celebrate the grace, intellect, and unique character within our graduating class. Without further ado, let us unveil the recipients of tonight’s prestigious awards.”
+        </p>
+    </header>
+
+    <div class="container">
+        <div class="award-grid">
+            <!-- Awards List -->
+            <div class="award-card">
+                <h3>Best Dressed</h3>
+                <p>Awarded to the gentleman who displays impeccable tailoring and a sophisticated sense of style.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Gown</h3>
+                <p>Dedicated to the lady who showcases unparalleled sartorial grace and elegance in her choice of attire.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Face Card</h3>
+                <p>For the individual possessing such striking and flawless features that their visual impact is truly a masterpiece.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Poise</h3>
+                <p>Recognising the student who carries themselves with effortless dignity and refined self-assurance.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Aura</h3>
+                <p>For the person whose presence is felt immediately, commanding the room with silent, sophisticated charisma.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Orator</h3>
+                <p>Honoring the individual known for their eloquent, persuasive, and articulate speech.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Visionary</h3>
+                <p>For the creative mind whose unique perspective and future goals inspire those around them.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Philanthropist</h3>
+                <p>Dedicated to the soul most committed to community service and making a selfless impact.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Scholar</h3>
+                <p>For the peer who balances outstanding academic brilliance with a spirit of humility.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Ensemble</h3>
+                <p>Awarded to the most sophisticated duo who perfectly complement each other’s style and energy.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Artistic Expression</h3>
+                <p>For the one who interprets the evening's theme with the most unique and creative flair.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Composure</h3>
+                <p>For the student who remains exceptionally calm, graceful, and steady under any pressure.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Wit</h3>
+                <p>Recognising the individual who possesses a sharp, intelligent, and refined sense of humor.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Global Citizen</h3>
+                <p>For the student who best embodies international-mindedness and a deep respect for cultural diversity.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Initiative</h3>
+                <p>Awarded to the student who has demonstrated leadership and led positive change with grace.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Performance</h3>
+                <p>For the most captivating presence, whether on stage or through their magnetic personality.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Innovation</h3>
+                <p>For the forward-thinker who consistently approaches challenges with modern and original solutions.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Resilience</h3>
+                <p>Honoring the student who has navigated academic or personal challenges with admirable dignity.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Integrity</h3>
+                <p>For the individual of unwavering moral character who consistently stays true to their principles.</p>
+            </div>
+            <div class="award-card">
+                <h3>Best Legacy</h3>
+                <p>For the student whose positive influence and contributions will be remembered long after graduation.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 INTERNATIONAL SCHOOL PROM NIGHT | CLASS OF 2026
+    </footer>
+
+</body>
+</html>
